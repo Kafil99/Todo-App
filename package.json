@@ -1,0 +1,19 @@
+{
+  "name": "cli-todo-app",
+  "version": "1.0.0",
+  "description": "A CLI-based todo application with in-memory storage",
+  "main": "todo.py",
+  "scripts": {
+    "start": "python todo.py",
+    "interactive": "python todo_interactive.py",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "cli",
+    "todo",
+    "command-line",
+    "productivity"
+  ],
+  "author": "CLI Todo App",
+  "license": "MIT"
+}
